@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1678f9ba5c3a73498756cf0087abefe, type: 3}
+  m_Name: SampleDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  Nodes:
+  - SpeakerName: TestNPC
+    Text: This is the entry text. Select option one or two to branch into two lines
+      of dialogue.
+    TextSpeed: 40
+    Choices:
+    - ChoiceText: Option 1
+      TargetNodeIndex: 1
+    - ChoiceText: Option 2
+      TargetNodeIndex: 2
+    NextNodeIndex: -1
+  - SpeakerName: TestNPC
+    Text: Option one selected. This should merge back to the main dialogue path after
+      this line.
+    TextSpeed: 40
+    Choices: []
+    NextNodeIndex: 3
+  - SpeakerName: TestNPC
+    Text: Option two selected. This should merge back to the main dialogue path after
+      this line.
+    TextSpeed: 40
+    Choices: []
+    NextNodeIndex: 3
+  - SpeakerName: DifferentName
+    Text: Main dialogue path for both options to merge to. Note that the speaker
+      name can change too.
+    TextSpeed: 40
+    Choices: []
+    NextNodeIndex: -1

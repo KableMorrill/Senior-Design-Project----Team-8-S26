@@ -1,0 +1,32 @@
+using UnityEngine;
+
+public class #SCRIPTNAME# : PlayerBaseState
+{
+    public #SCRIPTNAME#(PlayerStateMachine stateMachine) : base(stateMachine) { }
+
+    public override void Enter()
+    {
+        //TODO: Handle state entry logic here
+    }
+
+    public override void Tick(float deltaTime)
+    {
+        //Handle universal player logic
+        base.Tick(deltaTime);
+
+        //TODO: Check state transitions here
+    }
+
+    public override void FixedTick(float fixedDeltaTime)
+    {
+        //Handle universal player logic
+        base.FixedTick(fixedDeltaTime);
+
+        //TODO: Handle movement/physics here
+    }
+
+    public override void Exit()
+    {
+        //TODO: Handle state exit logic here
+    }
+}

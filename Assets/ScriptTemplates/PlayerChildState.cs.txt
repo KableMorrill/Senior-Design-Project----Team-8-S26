@@ -1,0 +1,30 @@
+using UnityEngine;
+
+public class #SCRIPTNAME# : PlayerBaseState
+{
+    public #SCRIPTNAME#(PlayerStateMachine stateMachine) : base(stateMachine) { }
+
+    public override void Enter()
+    {
+        //Child state: Also activate the parent state
+        //TODO: Change PlayerParentState to the actual parent state
+        //_stateMachine.SwitchParentState(new PlayerParentState(_stateMachine));
+
+        //TODO: Handle state entry logic here
+    }
+
+    public override void Tick(float deltaTime)
+    {
+        //TODO: Check state transitions here
+    }
+
+    public override void FixedTick(float fixedDeltaTime)
+    {
+        //TODO: Handle movement/physics here
+    }
+
+    public override void Exit()
+    {
+        //TODO: Handle state exit logic here
+    }
+}

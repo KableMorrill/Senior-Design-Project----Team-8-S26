@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d55e1c944862374d97cd7b9e110bac2, type: 3}
+  m_Name: Basic Enemy Stats
+  m_EditorClassIdentifier: Assembly-CSharp::NPCMovementStats
+  PatrolSpeed: 3
+  ChaseSpeed: 5
+  DetectionRange: 8
+  LoseAggroRange: 14
+  GroundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  EdgeDetectionRayLength: 1.5
+  WallDetectionRayLength: 0.3
+  ProjectilePrefab: {fileID: 0}
+  FireCooldown: 2
+  ProjectileFlightTime: 0.8
+  AttackRangeRatio: 0.75
+  TurretBulletSpeed: 8
+  HopsPerBurst: 3
+  HopPauseTime: 2
+  HopHeight: 6.5
+  HopTimeTillApex: 0.35
+  HopHorizontalSpeed: 5
+  StompBounceForce: 15
+  DeathLingerTime: 0.4
+  ShowEdgeDetection: 0
+  ShowWallDetection: 0
+  ShowDetectionRange: 0

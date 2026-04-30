@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find 'c:/Program Files/PlasticSCM5' -name *.template -o -name *unity* -o -name *ignore*)",
+      "Bash(xargs grep:*)",
+      "Bash(find 'c:/Program Files/PlasticSCM5' -type f \\\\\\(-name *.html -o -name *.txt -o -name README* \\\\\\))",
+      "WebSearch",
+      "WebFetch(domain:support.unity.com)",
+      "WebFetch(domain:blog.plasticscm.com)",
+      "WebFetch(domain:gist.github.com)",
+      "WebFetch(domain:wiert.me)",
+      "Bash(awk '/PrefabInstance:/{p=1; buf=\"\"} p{buf=buf\"\\\\n\"$0} /m_SourcePrefab.*72d81115a004a6a4fa376a36b979ec40/{if\\(p\\){print buf; p=0}} /m_SourcePrefab/{if\\($0 !~ \"72d81115\"\\) p=0}' 'c:/Users/kable/wkspaces/Senior Design Video Game-Senior Design Video Game/Assets/Scenes/__TRACKED_VAR__.unity')",
+      "Bash(grep -oE 'm_SourcePrefab: \\\\{fileID: 100100000, guid: [a-f0-9]+' 'c:/Users/kable/wkspaces/Senior Design Video Game-Senior Design Video Game/Assets/Scenes/__TRACKED_VAR__.unity')"
+    ]
+  }
+}

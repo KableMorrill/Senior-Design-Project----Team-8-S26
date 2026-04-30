@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 1b2e913f958688c48a61fac09a08f182
+  - enabled: 1
+    path: Assets/Scenes/World 3.unity
+    guid: d3eaccddde480b74e88592d87174375a
+  - enabled: 1
+    path: Assets/Scenes/3-1.unity
+    guid: ed78bf88cde9ec640a741ce957b372f3
+  - enabled: 1
+    path: Assets/Scenes/3-2.unity
+    guid: fa02e89b6f69a1e499bd3ff73e2115bc
+  - enabled: 1
+    path: Assets/Scenes/Sandbox.unity
+    guid: 789b5dbac361d364b97a819b067cf9cb
+  - enabled: 1
+    path: Assets/Scenes/Sandbox 2.unity
+    guid: bff2928e6dc84fd418a9aaa128066c3b
+  - enabled: 1
+    path: Assets/Scenes/Progression Test/Test World 1.unity
+    guid: 7a0f2c6902263064a8963e892c200ced
+  - enabled: 1
+    path: Assets/Scenes/Progression Test/Test 1-1.unity
+    guid: da63a6804cb03004ba455d46c55f34f4
+  - enabled: 1
+    path: Assets/Scenes/Progression Test/Test 1-2.unity
+    guid: 86957b227dd4bdf49a79f7900c5cc613
+  - enabled: 1
+    path: Assets/Scenes/Progression Test/Test World 2.unity
+    guid: 14141508de21cc0469f51fc5466293fd
+  - enabled: 1
+    path: Assets/Scenes/Progression Test/Test 2-1.unity
+    guid: 536726c58fb2d15449aa7b40a7023c95
+  - enabled: 1
+    path: Assets/Scenes/Progression Test/Test 2-2.unity
+    guid: 917dc57ad3906cd468c292c03a31e98f
+  - enabled: 1
+    path: Assets/Scenes/World 2.unity
+    guid: 83947613c4538a04da5afe9fe17d4ab8
+  - enabled: 1
+    path: Assets/Scenes/2-1.unity
+    guid: 37a9f6980d1ad794fa5593d75944abbc
+  - enabled: 1
+    path: Assets/Scenes/2-2.unity
+    guid: 823b3dc64fc1e794d8d89462d90f80f2
+  - enabled: 1
+    path: Assets/Scenes/World 1.unity
+    guid: 258339707dad4e04a96d0ebf4edaa86a
+  - enabled: 1
+    path: Assets/Scenes/1-1.unity
+    guid: da00911f97894ce4aa6233538cc3ae17
+  - enabled: 1
+    path: Assets/Scenes/1-2.unity
+    guid: b435bc15556b675439a918f2c89d8811
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
