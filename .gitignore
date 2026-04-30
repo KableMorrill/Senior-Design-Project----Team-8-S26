@@ -104,3 +104,12 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Plastic SCM workspace metadata
+.plastic/
+hidden_changes.conf
+ignore.conf
+ignore.conf.private*
+
+# Claude Code local config
+.claude/
